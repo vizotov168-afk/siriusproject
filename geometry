@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>Все теоремы геометрии за 7 класс</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Roboto, system-ui, sans-serif; background-color: #ffffff; color: #1e2b3c; line-height: 1.6; padding: 0; margin: 0; }
+        header { background: linear-gradient(135deg, #0b3b5c, #1a4d6e); color: white; padding: 2rem 1rem; text-align: center; box-shadow: 0 4px 12px rgba(0,40,80,0.2); }
+        h1 { font-size: 2.2rem; margin-bottom: 0.5rem; font-weight: 600; letter-spacing: -0.5px; }
+        .subhead { font-size: 1.2rem; opacity: 0.9; font-weight: 300; }
+        .nav-menu { background-color: #e8f0fe; padding: 1.5rem 1rem; border-bottom: 3px solid #1a4d6e; }
+        .nav-menu h2 { color: #0b3b5c; font-size: 1.6rem; margin-bottom: 1rem; text-align: center; }
+        .nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; max-width: 1200px; margin: 0 auto; }
+        .nav-links a { background-color: white; color: #0b3b5c; text-decoration: none; padding: 0.8rem 1.5rem; border-radius: 40px; font-weight: 600; font-size: 1rem; border: 2px solid #1a4d6e; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.05); flex: 0 1 auto; }
+        .nav-links a:hover { background-color: #1a4d6e; color: white; border-color: #0b3b5c; transform: translateY(-2px); box-shadow: 0 6px 12px rgba(26,77,110,0.3); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem 1rem; }
+        .section { margin-bottom: 3rem; scroll-margin-top: 1rem; }
+        .section-title { font-size: 2rem; color: #0b3b5c; border-left: 8px solid #1a4d6e; padding-left: 1rem; margin-bottom: 2rem; font-weight: 600; }
+        .theorems-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+        .theorem-card { background: #ffffff; border-radius: 24px; padding: 1.5rem; box-shadow: 0 10px 25px -5px rgba(0,50,100,0.1); border: 1px solid rgba(26,77,110,0.2); transition: transform 0.2s, box-shadow 0.2s; display: flex; flex-direction: column; }
+        .theorem-card:hover { transform: translateY(-5px); box-shadow: 0 20px 30px -8px rgba(11,59,92,0.2); border-color: #1a4d6e; }
+        .theorem-name { font-size: 1.3rem; font-weight: 700; color: #0b3b5c; margin-bottom: 0.75rem; border-bottom: 2px dashed #9bb7d4; padding-bottom: 0.5rem; }
+        .theorem-text { font-size: 1rem; color: #2c3e50; flex-grow: 1; }
+        .theorem-text p { margin-bottom: 0.5rem; }
+        .example { background-color: #f0f7ff; border-left: 4px solid #1a4d6e; padding: 0.75rem; margin-top: 1rem; border-radius: 12px; font-size: 0.95rem; color: #01497c; }
+        .example strong { color: #0b3b5c; }
+        .theorem-image { margin-top: 1rem; text-align: center; }
+        .theorem-image img { max-width: 100%; height: auto; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border: 1px solid #d0e0f0; }
+        footer { background-color: #0b3b5c; color: #cfdfed; text-align: center; padding: 2rem; margin-top: 2rem; font-size: 1rem; }
+        footer a { color: white; text-decoration: underline; }
+        .back-to-top { position: fixed; bottom: 2rem; right: 2rem; background: #1a4d6e; color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; text-decoration: none; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: background 0.2s; z-index: 100; }
+        .back-to-top:hover { background: #0b3b5c; }
+        @media (max-width: 480px) { h1 { font-size: 1.8rem; } .nav-links a { padding: 0.6rem 1rem; font-size: 0.9rem; } .theorems-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📐 Геометрия 7 класс</h1>
+    <div class="subhead">Все теоремы школьной программы в одном месте</div>
+</header>
+
+<nav class="nav-menu">
+    <h2>📋 Содержание</h2>
+    <div class="nav-links">
+        <a href="#ugly">Углы</a>
+        <a href="#triangles">Треугольники</a>
+        <a href="#parallel">Параллельные прямые</a>
+        <a href="#right">Прямоугольный треугольник</a>
+        <a href="#circle">Окружность</a>
+        <a href="#additional">Дополнительные</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <section id="ugly" class="section">
+        <h2 class="section-title">📏 Углы и их свойства</h2>
+        <div class="theorems-grid">
+            <div class="theorem-card">
+                <div class="theorem-name">1. Смежные углы</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Сумма смежных углов равна 180°.</p>
+                    <div class="example"><strong>Пример:</strong> ∠1 = 40°, тогда ∠2 = 140°.</div>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/1@2x-1024x627.png" alt="Смежные углы">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">2. Вертикальные углы</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Вертикальные углы равны.</p>
+                    <div class="example"><strong>Пример:</strong> При пересечении двух прямых образуются две пары равных углов.</div>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/2@2x-1024x627.png" alt="Вертикальные углы">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">3. Перпендикулярные прямые</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Две прямые, перпендикулярные третьей, параллельны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://cdn-user84060.skyeng.ru/uploads/62ac47b7c22c3839449008-67ba3f1211eca221900274.webp" alt="Перпендикулярные прямые">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="triangles" class="section">
+        <h2 class="section-title">🔺 Треугольники</h2>
+        <div class="theorems-grid">
+            <div class="theorem-card">
+                <div class="theorem-name">4. Первый признак равенства</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема (I признак):</strong> Если две стороны и угол между ними одного треугольника соответственно равны двум сторонам и углу между ними другого треугольника, то такие треугольники равны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/1-6-1024x627.png" alt="Первый признак равенства треугольников">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">5. Второй признак равенства</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема (II признак):</strong> Если сторона и два прилежащих к ней угла одного треугольника соответственно равны стороне и двум прилежащим углам другого треугольника, то такие треугольники равны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://cdn-user84060.skyeng.ru/uploads/612f47ad0a388728389670-67ba5e5b01474580062287.webp" alt="Второй признак равенства треугольников">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">6. Третий признак равенства</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема (III признак):</strong> Если три стороны одного треугольника соответственно равны трём сторонам другого треугольника, то такие треугольники равны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://foxford.ru/static/wiki/mat/priznaki-ravenstva-treugolnikov/priznaki-ravenstva-treugolnikov-3.png" alt="Третий признак равенства треугольников SSS">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">7. Равнобедренный треугольник</div>
+                <div class="theorem-text">
+                    <p><strong>Свойство:</strong> В равнобедренном треугольнике углы при основании равны.</p>
+                    <p><strong>Признак:</strong> Если в треугольнике два угла равны, то он равнобедренный.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://skysmart.ru/uploads/articles/mathematic/chto-takoe-ravnobedrennyj-treugolnik/ravnobedrennyy-treugolnik-1.png" alt="Равнобедренный треугольник">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">8. Медиана, биссектриса, высота</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> В равнобедренном треугольнике медиана, проведённая к основанию, является биссектрисой и высотой.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/mediána-v-ravnobedrennom.png" alt="Медиана, биссектриса и высота в равнобедренном треугольнике">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">9. Неравенство треугольника</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Каждая сторона треугольника меньше суммы двух других сторон.</p>
+                    <div class="example"><strong>Пример:</strong> Стороны 3,4,5: 5 < 3+4 (5<7) — верно.</div>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://foxford.ru/static/wiki/mat/neravenstvo-treugolnika/neravenstvo-treugolnika.png" alt="Неравенство треугольника">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="parallel" class="section">
+        <h2 class="section-title">📐 Параллельные прямые</h2>
+        <div class="theorems-grid">
+            <div class="theorem-card">
+                <div class="theorem-name">10. Признак по накрест лежащим углам</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Если при пересечении двух прямых секущей накрест лежащие углы равны, то прямые параллельны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/nakrest-lezhashchie-ugly.png" alt="Накрест лежащие углы">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">11. Признак по соответственным углам</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Если при пересечении двух прямых секущей соответственные углы равны, то прямые параллельны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://cdn-user84060.skyeng.ru/uploads/соответственные-углы.png" alt="Соответственные углы">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">12. Признак по односторонним углам</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Если при пересечении двух прямых секущей сумма односторонних углов равна 180°, то прямые параллельны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://foxford.ru/static/wiki/mat/parallelnye-pryamye/odnostoronnie-ugly.png" alt="Односторонние углы">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">13. Аксиома параллельных</div>
+                <div class="theorem-text">
+                    <p><strong>Аксиома:</strong> Через точку, не лежащую на данной прямой, проходит только одна прямая, параллельная данной.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://skysmart.ru/uploads/articles/mathematic/parallelnye-pryamye/aksoma-parallelnyh.png" alt="Аксиома параллельных">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">14. Свойства параллельных прямых</div>
+                <div class="theorem-text">
+                    <p>Если две параллельные прямые пересечены секущей, то:</p>
+                    <p>• накрест лежащие углы равны;</p>
+                    <p>• соответственные углы равны;</p>
+                    <p>• сумма односторонних углов равна 180°.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/svoystva-parallelnyh-pryamykh.png" alt="Свойства параллельных прямых">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="right" class="section">
+        <h2 class="section-title">◤ Прямоугольный треугольник</h2>
+        <div class="theorems-grid">
+            <div class="theorem-card">
+                <div class="theorem-name">15. Сумма острых углов</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Сумма острых углов прямоугольного треугольника равна 90°.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://foxford.ru/static/wiki/mat/priamougolnyy-treugolnik/summa-ostrykh-uglov.png" alt="Сумма острых углов">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">16. Катет против угла 30°</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Катет прямоугольного треугольника, лежащий против угла в 30°, равен половине гипотенузы.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://skysmart.ru/uploads/articles/mathematic/ugol-30-gradusov/katet-protiv-30.png" alt="Катет против 30°">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">17. Признаки равенства (для прямоуг.)</div>
+                <div class="theorem-text">
+                    <p><strong>Признак:</strong> Если гипотенуза и катет одного прямоугольного треугольника соответственно равны гипотенузе и катету другого, то такие треугольники равны.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/priznak-ravenstva-pryamougolnykh.png" alt="Признак равенства прямоугольных треугольников">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="circle" class="section">
+        <h2 class="section-title">⚪ Окружность</h2>
+        <div class="theorems-grid">
+            <div class="theorem-card">
+                <div class="theorem-name">18. Радиус и касательная</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Касательная к окружности перпендикулярна радиусу, проведённому в точку касания.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://skysmart.ru/uploads/articles/mathematic/kasatelnaya-k-okruzhnosti/kasatelnaya-perpendikulyarna-radiusu.png" alt="Касательная перпендикулярна радиусу">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">19. Отрезки касательных</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Отрезки касательных к окружности, проведённые из одной точки, равны и составляют равные углы с прямой, проходящей через эту точку и центр окружности.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://foxford.ru/static/wiki/mat/kasatelnye/kasatelnye-iz-odnoy-tochki.png" alt="Отрезки касательных из одной точки">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">20. Вписанный угол</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Вписанный угол измеряется половиной дуги, на которую он опирается.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://tetrika-school.ru/blog/wp-content/uploads/2025/04/vpisannyy-ugol.png" alt="Вписанный угол">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="additional" class="section">
+        <h2 class="section-title">📘 Дополнительные важные теоремы</h2>
+        <div class="theorems-grid">
+            <div class="theorem-card">
+                <div class="theorem-name">21. Теорема о внешнем угле</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> Внешний угол треугольника равен сумме двух внутренних углов, не смежных с ним.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://foxford.ru/static/wiki/mat/teorema-o-vneshnem-ugle/vneshniy-ugol.png" alt="Внешний угол треугольника">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">22. Соотношение сторон и углов</div>
+                <div class="theorem-text">
+                    <p><strong>Теорема:</strong> В треугольнике против большей стороны лежит больший угол, и обратно: против большего угла лежит большая сторона.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://yaklass.ru/i/sootnoshenie-storon-i-uglov.png" alt="Соотношение сторон и углов">
+                </div>
+            </div>
+            <div class="theorem-card">
+                <div class="theorem-name">23. Свойство медианы</div>
+                <div class="theorem-text">
+                    <p>В прямоугольном треугольнике медиана, проведённая к гипотенузе, равна половине гипотенузы.</p>
+                </div>
+                <div class="theorem-image">
+                    <img src="https://foxford.ru/static/wiki/mat/mediana-pryamougolnogo-treugolnika/mediana-k-gipotenuze.png" alt="Медиана к гипотенузе в прямоугольном треугольнике">
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© Проект по геометрии, 7 класс | Все теоремы собраны для удобного изучения</p>
+    <p>Сделано с ❤️ для школьников</p>
+</footer>
+
+<a href="#" class="back-to-top" title="Вернуться к началу">↑</a>
+
+</body>
+</html>
